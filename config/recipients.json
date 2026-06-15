@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "test": [
+      { "name": "Thomas", "email": "thomasferacero@gmail.com" }
+    ],
+    "subscribers": []
+  }
+}

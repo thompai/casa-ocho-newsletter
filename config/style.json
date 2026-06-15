@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "name": "Casa Ocho",
+    "tagline": "natural skincare",
+    "logo": "brand_assets/C8 logo.webp"
+  },
+  "colors": {
+    "background": "#F9F8F3",
+    "primary": "#66818B",
+    "secondary": "#ADC8D9",
+    "tertiary": "#DEE5E8",
+    "body_text": "#2d2d2d",
+    "muted_text": "#8a9fac"
+  },
+  "fonts": {
+    "headline": "Noto Serif",
+    "headline_fallback": "Georgia, serif",
+    "body": "Manrope",
+    "body_fallback": "-apple-system, Arial, sans-serif",
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600&family=Manrope:wght@400;500;600&display=swap"
+  },
+  "layout": {
+    "max_width_px": 620,
+    "body_font_size_px": 15,
+    "line_height": 1.75
+  }
+}
